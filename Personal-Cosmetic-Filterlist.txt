@@ -214,6 +214,8 @@ www.amazon.ca###primeDPUpsellStaticContainer
 www.amazon.ca###sc-abovethefold
 www.amazon.ca###sc-functional
 www.amazon.ca##.aok-clearfix.gwm-u-blackjack-typography
+www.amazon.ca##.a-spacing-top-medium.a-spacing-medium.a-alert-error.a-alert.a-box
+www.amazon.ca###prime-desktop-dp_feature_div_0
 
 ! some youtube.com things to hide, to make the website more usable. designed to look good when logged in. does break some things.
 ! note: you must disable cosmetic filtering TEMPORARALY to subscribe to any channel. i recommend going to the channel page, to avoid excessive advertisments.
@@ -587,6 +589,8 @@ localhost###suggestions
 localhost###search_url > .sidebar-collapsible
 localhost##.llm-model
 localhost###categories_container
+||localhost:8081/favicon_proxy$image
+localhost##.favicon
 
 ! it literally calls itself "disruptive"
 www.canadashistory.ca##.active.hasImage.dark.disruptive-cta
